@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | Full-Stack Developer Portfolio</title>
+  <meta name="description" content="Personal portfolio showcasing full-stack development projects and skills." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="logo">YN<span class="dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===== Hero / Home ===== -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-greeting">Hi, my name is</p>
+      <h1 class="hero-name">Your Name.</h1>
+      <h2 class="hero-tagline">I build things for the web.</h2>
+      <p class="hero-desc">
+        I'm a full-stack developer who enjoys building accessible, performant,
+        and thoughtfully designed digital experiences — from database to UI.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/yourusername" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        <a href="mailto:your.email@example.com" aria-label="Email">Email</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="section" id="about">
+    <div class="section-inner">
+      <h2 class="section-title"><span class="num">01.</span> About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Hello! I'm a developer who loves turning ideas into fully working
+            products — front to back. My interest in building things started
+            early, and it's evolved into a focus on creating full-stack web
+            applications using modern, reliable tools.
+          </p>
+          <p>
+            I'm currently focused on building accessible, scalable products
+            with clean APIs and well-structured data layers. When I'm not
+            coding, I enjoy learning about new frameworks, contributing to
+            open source, and refining my craft.
+          </p>
+          <p>Here are a few technologies I've been working with recently:</p>
+          <ul class="about-list" id="aboutSkillsList">
+            <!-- populated dynamically, with fallback below -->
+            <li>JavaScript (ES6+)</li>
+            <li>React.js</li>
+            <li>Node.js / Express</li>
+            <li>MongoDB / PostgreSQL</li>
+          </ul>
+        </div>
+        <div class="about-image">
+          <div class="image-frame">
+            <img src="assets/profile-placeholder.svg" alt="Portrait illustration" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section class="section section-alt" id="skills">
+    <div class="section-inner">
+      <h2 class="section-title"><span class="num">02.</span> Skills</h2>
+      <div id="skillsContainer" class="skills-grid">
+        <p class="loading-text">Loading skills…</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <h2 class="section-title"><span class="num">03.</span> Projects</h2>
+      <div id="projectsContainer" class="projects-grid">
+        <p class="loading-text">Loading projects…</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section section-alt" id="contact">
+    <div class="section-inner contact-inner">
+      <h2 class="section-title centered"><span class="num">04.</span> Get In Touch</h2>
+      <p class="contact-sub">
+        Have a project in mind, a question, or just want to say hi? My inbox is always open.
+      </p>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" id="submitBtn">Send Message</button>
+        <p id="formStatus" class="form-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Designed &amp; built by Your Name &middot; <span id="year"></span></p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
